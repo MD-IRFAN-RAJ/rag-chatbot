@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+env.bak
+venv.bak
+
+# Streamlit
+.streamlit/
+
+# Local Vector Database & Documents
+faiss_index/
+quantum_project_aurora.pdf
+*.pdf
+
+# Operating system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
